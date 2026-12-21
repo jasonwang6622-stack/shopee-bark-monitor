@@ -1,6 +1,3 @@
 {
-  "__health__::https://shopee.tw/product/1510747083/53668488583::[]": {
-    "failures": 147,
-    "alerted": true
-  }
+  "https://shopee.tw/product/1510747083/53668488583::[]": "out_of_stock"
 }
